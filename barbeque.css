@@ -1,0 +1,108 @@
+body{
+    background-color: antiquewhite;
+}
+.s1 a{
+    color: black;
+    text-decoration: none;
+    display: flex;
+    margin-top: 60px;
+    font-weight: 500;
+    font-size: 18px;
+}
+.s1{
+    display: flex;
+    gap: 20px;
+}
+.s2{
+    display: flex;
+    margin-top: 35px;
+    gap: 20px;
+}
+.delivery a{
+    color: rgb(255, 81, 0);
+    text-decoration: none;
+    margin-top: 19px;
+    margin-right: 16px;
+}
+.delivery{
+    display: flex;
+    border-radius: 10px;
+    border: 1px none rgb(207, 96, 51);
+    background-color:rgb(224, 148, 118);
+    height: 60px;
+}
+.map{
+    display: flex;
+    border-radius: 10px;
+    border: 1px none rgb(207, 96, 51);
+    background-color:rgb(224, 148, 118);
+    height: 60px;
+}
+.bar{
+    display: flex;
+    gap: 60px;
+    margin-left: 55px;
+}
+#res{
+    background-color:rgb(224, 148, 118);
+    border: 1px none;
+    border-radius: 10px;
+    margin-right: 16px;
+}
+.line{
+    margin-top: 20px;
+}
+.pro{
+    margin-top: 20px;
+}
+.bas{
+    margin-top: 15px;
+}
+a:hover{
+    color : rgb(255, 145, 0)
+}
+#sub1{
+    text-align: center;
+}
+#wel{
+    font-size: 38px;
+    font-family :'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+#you{
+    font-size: 23px;
+    color: rgb(255, 115, 0);
+    font-family: sans-serif;
+}
+#cat{
+    margin-left: 250px;
+    border: 1px none;
+    border-radius: 5px;
+}
+#dog{
+
+    height: 108px;
+    /* margin-left: 360px; */
+    border-radius: 15px;
+    border: 1px none;
+    font-size: 20px;
+    background-color: #f0f0f0;
+}
+button{
+    background-color: #f58220;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    justify-content: center;
+    padding: 25px;
+
+}
+#sub11{
+    display: flex;
+    background-color: #f0f0f0;
+    width: 800px;
+   margin-left: 250px;
+   border-radius: 10px;
+   border: 1px none;
+}
